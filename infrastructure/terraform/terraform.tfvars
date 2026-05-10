@@ -1,0 +1,10 @@
+aws_region            = "ap-south-1"
+aws_profile           = "praveen"
+azure_subscription_id = "9e05081b-92b8-4ace-af31-e5ab227f0871"
+azure_tenant_id       = "bb7da6a0-7fb3-49d7-ba71-0f1a8fa6bda9"
+azure_location        = "centralindia"
+project_name          = "ammazone"
+eks_node_instance_type = "t3.micro"
+eks_node_count        = 7
+budget_alert_email    = "rahulrathnavel15@gmail.com"
+budget_limit          = 90
