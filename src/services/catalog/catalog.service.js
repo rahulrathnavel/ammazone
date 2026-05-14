@@ -8,7 +8,7 @@ async function listProducts() {
     return products || [];
   } catch (error) {
     console.error('Error fetching products:', error);
-    return undefined;
+    return [];
   }
 }
 
